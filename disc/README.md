@@ -4,15 +4,15 @@ In order for you to run the game, you'll need to provide your game files named i
 
 ## Place The Following Files Here:
 
-    - Game.bin
-    - Game (Track 1).bin -- (If Tracks exist for the game)
-    - Game (USA) (Track 2).bin -- (If Tracks exist for the game)
-    - Game (PAL) (Track 2).bin -- (If Tracks exist for the game)
-    - Game (JPN) (Track 2).bin -- (If Tracks exist for the game)
-    - Game.cue
-    - Game (USA).cue
-    - Game (PAL).cue
-    - Game (JPN).cue
+    - PlaceHolder.bin
+    - PlaceHolder (Track 1).bin -- (If Tracks exist for the game)
+    - PlaceHolder (USA) (Track 2).bin -- (If Tracks exist for the game)
+    - PlaceHolder (PAL) (Track 2).bin -- (If Tracks exist for the game)
+    - PlaceHolder (JPN) (Track 2).bin -- (If Tracks exist for the game)
+    - PlaceHolder.cue
+    - PlaceHolder (USA).cue
+    - PlaceHolder (PAL).cue
+    - PlaceHolder (JPN).cue
 
 ## Real Examples
 
