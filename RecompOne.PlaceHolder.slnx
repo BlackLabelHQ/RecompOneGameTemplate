@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RecompOne.PlaceHolder.csproj" />
+  <Project Path="RecompOne/RecompOne.Runtime/RecompOne.Runtime.csproj" />
+  <Project Path="RecompOne/RecompOne.UI.BigPicture/RecompOne.UI.BigPicture.csproj" />
+  <Project Path="RecompOne/RecompOne.UI/RecompOne.UI.csproj" />
+</Solution>

@@ -1,0 +1,11 @@
+{
+  "game": {
+    "id": "SLUS-12345",
+    "name": "PlaceHolder",
+    "output": "../generated"
+  },
+  "cue": "../disc/PlaceHolder.cue",
+  "funcMap": "funcmaps/main.json",
+  "overlays": [],
+  "include": [ "patches/*.json" ]
+}
